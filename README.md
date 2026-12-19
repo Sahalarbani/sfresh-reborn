@@ -1,0 +1,63 @@
+# SFresh Reborn
+
+Icon pack Android: squircle lembut agak 3D/clay, warna brand, glyph
+mengikuti logo aplikasinya supaya gampang dikenali tanpa membaca label.
+Paket terpisah dari S Fresh Pack lama — keduanya bisa terpasang
+berdampingan, tinggal pilih di launcher.
+
+![Contact sheet](docs/contact-sheet.jpg)
+
+## Isi v1.0.0
+
+- **867 ikon** 256×256 (WebP) di katalog; **847 paket aplikasi**
+  terpetakan di `appfilter.xml`, sisanya aset tema (folder/mask/
+  status-bar) yang ikut terbawa dari set aset asalnya.
+- Cakupan jujur: set aset ini berat ke aplikasi China/MIUI. Ikon inti
+  Indonesia/global yang belum ada (Chrome, Shopee, Tokopedia, Spotify,
+  Gojek, DANA, OVO, bank, Roblox, Discord, Netflix, Play Store, dll)
+  menyusul digambar dengan gaya yang sama di rilis berikutnya.
+  WhatsApp saat ini masih ada tanda `+` dari aset asalnya, ikut
+  diperbaiki di gelombang itu.
+- Aplikasi yang belum terpetakan dibungkus masking
+  (`iconback` gradasi / `iconmask` squircle / `iconupon` border glossy /
+  `scale 0.8`) di launcher yang mendukungnya, termasuk SLauncher,
+  jadi bentuknya tetap seragam.
+- Pemetaan memakai fallback per paket (`component="<package>"`, dibaca
+  SLauncher) plus `ComponentInfo` untuk paket yang activity
+  launcher-nya diketahui dari data nyata. Launcher yang hanya membaca
+  `ComponentInfo` mungkin belum menerapkan sebagian ikon — cakupan
+  activity diperluas bertahap.
+
+## Cara pakai
+
+1. Pasang APK dari [Releases](https://github.com/Sahalarbani/sfresh-reborn/releases).
+2. SLauncher: Pengaturan → Tampilan → Paket ikon → **SFresh Reborn**.
+   Tombol "Terapkan ke SLauncher" di aplikasi pack membuka pengaturan
+   itu (SLauncher tidak punya intent terapkan publik, jadi pack tidak
+   bisa memasang dirinya sendiri).
+3. Launcher lain: Nova / Lawnchair / ADW / GO / Apex dikenali lewat
+   intent discovery standar; terapkan dari pengaturan launcher
+   masing-masing.
+
+## Update
+
+Pack punya **in-app update** sejak v1.0.0: buka aplikasi pack, update
+dicek otomatis (maksimal 6 jam sekali) atau manual lewat tombol
+"Cek update", lalu unduh dengan progres, verifikasi nama package +
+versionCode lebih baru + sertifikat tanda tangan sama persis, dan
+pasang langsung dari dashboard. Sekali saja Android akan meminta izin
+"pasang aplikasi tidak dikenal" untuk pack ini.
+
+Izin hanya dua, khusus update itu: `INTERNET` dan
+`REQUEST_INSTALL_PACKAGES`. Tidak ada boot receiver, tidak ada
+billing, tidak ada pelacakan.
+
+## Catatan
+
+Nama aplikasi hanya untuk pemetaan; logo dan merek adalah milik
+pemiliknya masing-masing, pack ini tidak berafiliasi dengan mereka.
+Permintaan penghapusan: buka issue di repo ini.
+
+Peta paket → nama drawable ada di `tools/icon-map.json`;
+`tools/audit_icons.py` memeriksa konsistensi ikon, pemetaan, katalog,
+dan izin (dijalankan CI sebelum build).

@@ -1,0 +1,4 @@
+// SFresh Reborn — icon pack, no dependencies, plain Java dashboard.
+plugins {
+    id "com.android.application" version "8.7.3" apply false
+}

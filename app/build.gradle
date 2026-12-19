@@ -1,0 +1,46 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.arbdevai.sfreshreborn"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.arbdevai.sfreshreborn"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    // Consistent release signing: CI decodes the pack keystore (PKCS12)
+    // from GitHub secrets and passes it via env, same pattern as the
+    // user's other apps. Local builds without env stay unsigned.
+    signingConfigs {
+        release {
+            def ks = System.getenv("RELEASE_KEYSTORE")
+            if (ks) {
+                storeFile file(ks)
+                storeType "PKCS12"
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (System.getenv("RELEASE_KEYSTORE")) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
