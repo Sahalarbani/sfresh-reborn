@@ -190,8 +190,6 @@
     <item drawable="com_android_overlay_cngmstelecomm"/>
     <item drawable="com_cnki_android_cnkimobile"/>
     <item drawable="com_qti_service_colorservice"/>
-    <item drawable="com_zhiliaoapp_musically"/>
-    <item drawable="com_telkom_mwallet"/>
     <item drawable="com_kuaikan_comic"/>
     <item drawable="android_overlay_common"/>
     <item drawable="android_qvaoverlay_common"/>
@@ -410,6 +408,7 @@
     <item drawable="com_lazada_android"/>
     <item drawable="com_pingan_lifeinsurance"/>
     <item drawable="com_cloudy_linglingbang"/>
+    <item drawable="com_telkom_mwallet"/>
     <item drawable="com_baidu_searchbox_lite"/>
     <item drawable="com_gorgeous_lite"/>
     <item drawable="com_ss_android_article_lite"/>
@@ -787,6 +786,7 @@
     <item drawable="cn_suoqingning_tide"/>
     <item drawable="com_baidu_tieba"/>
     <item drawable="com_tiket_gits"/>
+    <item drawable="com_zhiliaoapp_musically"/>
     <item drawable="com_tencent_tim"/>
     <item drawable="com_qualcomm_timeservice"/>
     <item drawable="com_xiaomi_tinygame"/>

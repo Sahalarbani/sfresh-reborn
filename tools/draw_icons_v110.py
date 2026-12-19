@@ -560,10 +560,13 @@ def main():
         icon_map[pkg] = name
         labels[pkg] = label
         print("drew", pkg, "->", name)
+    labels.update({"com.zhiliaoapp.musically": "TikTok",
+                   "cn.canva.editor": "Canva",
+                   "cn.amazon.mShop.android": "Amazon"})
     for pkg, name in ALIASES.items():
         assert os.path.exists(os.path.join(DRAW, name + ".webp")), name
         icon_map[pkg] = name
-        labels.setdefault(pkg, {"com.ss.android.ugc.trill": "TikTok", "com.canva.editor": "Canva", "com.amazon.mShop.android.shopping": "Amazon", "com.telkomsel.tcash": "LinkAja"}.get(pkg, pkg))
+        labels[pkg] = {"com.ss.android.ugc.trill": "TikTok", "com.canva.editor": "Canva", "com.amazon.mShop.android.shopping": "Amazon", "com.telkomsel.tcash": "LinkAja"}.get(pkg, pkg)
         print("alias", pkg, "->", name)
 
     # appfilter: rebuild from icon-map, keep masking header shape
@@ -604,7 +607,7 @@ def main():
 
     # catalog: unique drawables, new icons first-class entries
     seen, order = set(), []
-    for pkg in sorted(icon_map, key=lambda p: (labels.get(p, p).lower(), p)):
+    for pkg in sorted(icon_map, key=lambda p: (p in ALIASES, labels.get(p, p).lower(), p)):
         if icon_map[pkg] not in seen:
             seen.add(icon_map[pkg])
             order.append((icon_map[pkg], labels.get(pkg, pkg), pkg))

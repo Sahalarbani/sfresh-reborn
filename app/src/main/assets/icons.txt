@@ -16,7 +16,7 @@ com_baidu_xin_aiqicha	Aiqicha	com.baidu.xin.aiqicha
 com_alibaba_aliexpresshd	AliExpress	com.alibaba.aliexpresshd
 com_eg_android_alipaygphone	AlipayGphone	com.eg.android.AlipayGphone
 com_convenabject_allocat	Allocat	com.convenabject.allocat
-cn_amazon_mshop_android	Amazon	com.amazon.mShop.android.shopping
+cn_amazon_mshop_android	Amazon	cn.amazon.mShop.android
 com_miui_analytics	Analytics	com.miui.analytics
 com_commercepro_and	And	com.commercepro.and
 air_tv_douyu_android	Android	air.tv.douyu.android
@@ -143,7 +143,7 @@ com_android_camera	Camera	com.android.camera
 com_android_cameraextensions	Cameraextensions	com.android.cameraextensions
 com_intsig_camscanner	Camscanner	com.intsig.camscanner
 bin_mt_plus_canary	Canary	bin.mt.plus.canary
-cn_canva_editor	Canva	com.canva.editor
+cn_canva_editor	Canva	cn.canva.editor
 com_lemon_lvoverseas	CapCut	com.lemon.lvoverseas
 com_byd_aeri_caranywhere	Caranywhere	com.byd.aeri.caranywhere
 com_jiongji_andriod_card	Card	com.jiongji.andriod.card
@@ -187,8 +187,6 @@ com_qualcomm_qti_cne	Cne	com.qualcomm.qti.cne
 com_android_overlay_cngmstelecomm	Cngmstelecomm	com.android.overlay.cngmstelecomm
 com_cnki_android_cnkimobile	Cnkimobile	com.cnki.android.cnkimobile
 com_qti_service_colorservice	Colorservice	com.qti.service.colorservice
-com_zhiliaoapp_musically	com.ss.android.ugc.trill	com.ss.android.ugc.trill
-com_telkom_mwallet	com.telkomsel.tcash	com.telkomsel.tcash
 com_kuaikan_comic	Comic	com.kuaikan.comic
 android_overlay_common	Common	android.overlay.common
 android_qvaoverlay_common	Common	android.qvaoverlay.common
@@ -407,6 +405,7 @@ com_miui_video_launcher1	Launcher1	com.miui.video.Launcher1
 com_lazada_android	Lazada	com.lazada.android
 com_pingan_lifeinsurance	Lifeinsurance	com.pingan.lifeinsurance
 com_cloudy_linglingbang	Linglingbang	com.cloudy.linglingbang
+com_telkom_mwallet	LinkAja	com.telkom.mwallet
 com_baidu_searchbox_lite	Lite	com.baidu.searchbox.lite
 com_gorgeous_lite	Lite	com.gorgeous.lite
 com_ss_android_article_lite	Lite	com.ss.android.article.lite
@@ -784,6 +783,7 @@ com_ataaw_tianyi	Tianyi	com.ataaw.tianyi
 cn_suoqingning_tide	Tide	cn.suoqingning.tide
 com_baidu_tieba	Tieba	com.baidu.tieba
 com_tiket_gits	tiket.com	com.tiket.gits
+com_zhiliaoapp_musically	TikTok	com.zhiliaoapp.musically
 com_tencent_tim	Tim	com.tencent.tim
 com_qualcomm_timeservice	Timeservice	com.qualcomm.timeservice
 com_xiaomi_tinygame	Tinygame	com.xiaomi.tinygame
