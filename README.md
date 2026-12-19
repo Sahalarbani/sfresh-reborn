@@ -7,18 +7,30 @@ berdampingan, tinggal pilih di launcher.
 
 ![Contact sheet](docs/contact-sheet.jpg)
 
-## Isi v1.0.0
+![Ikon baru v1.1.0](docs/contact-sheet-v1.1.0.jpg)
 
-- **867 ikon** 256×256 (WebP) di katalog; **847 paket aplikasi**
+## Isi v1.1.0
+
+- **909 ikon** 256×256 (WebP) di katalog; **893 paket aplikasi**
   terpetakan di `appfilter.xml`, sisanya aset tema (folder/mask/
   status-bar) yang ikut terbawa dari set aset asalnya.
-- Cakupan jujur: set aset ini berat ke aplikasi China/MIUI. Ikon inti
-  Indonesia/global yang belum ada (Chrome, Shopee, Tokopedia, Spotify,
-  Gojek, DANA, OVO, bank, Roblox, Discord, Netflix, Play Store, dll)
-  menyusul digambar dengan gaya yang sama di rilis berikutnya.
-  WhatsApp saat ini masih ada tanda `+` dari aset asalnya, ikut
-  diperbaiki di gelombang itu.
-- Aplikasi yang belum terpetakan dibungkus masking
+- **42 ikon inti digambar baru** dengan gaya Reborn yang sama
+  (sumber gambar programatik di `tools/draw_icons_v110.py`): Chrome,
+  Shopee, Tokopedia, Spotify, Gojek, GoPay, Grab, DANA, OVO, BCA
+  mobile, myBCA, BRImo, Livin' by Mandiri, Roblox, Discord, Netflix,
+  Play Store, Lazada, Blibli, Bukalapak, Traveloka, tiket.com,
+  PLN Mobile, MyPertamina, CapCut, Zoom, Slack, Notion, Termux,
+  Minecraft, Mobile Legends, Free Fire, PUBG Mobile, AliExpress,
+  Pinterest, Reddit, Threads, LinkAja, SeaBank, Jenius, Flip, dan
+  WhatsApp Business (badge B, beda dari WhatsApp biasa).
+- WhatsApp digambar ulang bersih — tanda `+` dari aset asal hilang.
+- Alias varian paket: TikTok (`com.ss.android.ugc.trill`), Canva
+  global, Amazon global, dan LinkAja lama (`com.telkomsel.tcash`)
+  menunjuk ikon yang sama tanpa file duplikat. GitHub dan Gemini
+  ternyata sudah ada di set aset asal.
+- Cakupan jujur: set aset asal berat ke aplikasi China/MIUI; gelombang
+  ini menutup ikon inti Indonesia/global yang paling sering dipakai.
+  Aplikasi lain yang belum terpetakan dibungkus masking
   (`iconback` gradasi / `iconmask` squircle / `iconupon` border glossy /
   `scale 0.8`) di launcher yang mendukungnya, termasuk SLauncher,
   jadi bentuknya tetap seragam.
