@@ -11,6 +11,27 @@ berdampingan, tinggal pilih di launcher.
 
 ![Ikon baru v1.2.0](docs/contact-sheet-v1.2.0.jpg)
 
+![Sebelum vs sesudah v1.3.0](docs/contact-sheet-v1.3.0.jpg)
+
+## Isi v1.3.0
+
+- Koreksi arah: aset tema ini adalah ikon **original** aplikasi yang
+  diperbagus, bukan glyph digambar ulang. **53 ikon** hasil gambar
+  programatik v1.1.0/v1.2.0 yang aplikasinya terpasang di HP
+  pengembang diganti ikon originalnya, cuma diperbagus
+  (`tools/enhance_originals_v130.py`): tile squircle penuh, saturasi
+  +15%, kontras +5%, highlight glossy halus, border glass. Bentuk dan
+  warna glyph tidak diubah. Termasuk WhatsApp (tanda `+` hilang tanpa
+  rombak) dan 8 alias v1.2.0 (Telepon, Kamera, Kalender, Galeri,
+  Perpesanan, Radio FM, File, SIM Toolkit) yang kini punya ikon ori
+  sendiri — tulisan Mandarin di Kalender dan Radio biru hilang.
+- Katalog **952 ikon**, **936 paket** terpetakan.
+- 32 ikon gambar programatik untuk aplikasi yang **tidak terpasang**
+  di HP pengembang (bank/e-wallet/game dll) dipertahankan sementara,
+  menunggu ikon originalnya tersedia — tidak digambar ulang lagi.
+- Masking tidak berubah: iOS glass varian F tanpa `iconback`,
+  `scale 1.05`.
+
 ## Isi v1.2.0
 
 - **944 ikon** 256×256 (WebP) di katalog; **936 paket aplikasi**

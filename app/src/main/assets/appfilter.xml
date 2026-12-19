@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- SFresh Reborn appfilter v1.2.0: 944 ikon katalog,
+<!-- SFresh Reborn appfilter v1.3.0: 952 ikon katalog,
      936 paket terpetakan (sisanya aset tema di katalog).
      Masking iOS glass varian F (keputusan user 2026-12-20): TANPA
      iconback/background, iconmask bentuk squircle, iconupon border
@@ -126,10 +126,10 @@
     <item component="com.android.cts.priv.ctsshim" drawable="com_android_cts_priv_ctsshim"/>
     <item component="com.android.deskclock" drawable="com_android_deskclock"/>
     <item component="com.android.devicelockcontroller" drawable="com_android_devicelockcontroller"/>
-    <item component="ComponentInfo{com.android.dialer/com.android.dialer.main.impl.MainActivity}" drawable="com_google_android_dialer"/>
-    <item component="com.android.dialer" drawable="com_google_android_dialer"/>
-    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="com_android_fileexplorer"/>
-    <item component="com.android.documentsui" drawable="com_android_fileexplorer"/>
+    <item component="ComponentInfo{com.android.dialer/com.android.dialer.main.impl.MainActivity}" drawable="com_android_dialer"/>
+    <item component="com.android.dialer" drawable="com_android_dialer"/>
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="com_android_documentsui"/>
+    <item component="com.android.documentsui" drawable="com_android_documentsui"/>
     <item component="com.android.dreams.basic" drawable="com_android_dreams_basic"/>
     <item component="com.android.dynsystem" drawable="com_android_dynsystem"/>
     <item component="com.android.email" drawable="com_android_email"/>
@@ -137,8 +137,8 @@
     <item component="com.android.eyedropper" drawable="com_android_eyedropper"/>
     <item component="com.android.federatedcompute.services" drawable="com_android_federatedcompute_services"/>
     <item component="com.android.fileexplorer" drawable="com_android_fileexplorer"/>
-    <item component="ComponentInfo{com.android.fmradio/com.android.fmradio.FmMainActivity}" drawable="com_miui_fmradio"/>
-    <item component="com.android.fmradio" drawable="com_miui_fmradio"/>
+    <item component="ComponentInfo{com.android.fmradio/com.android.fmradio.FmMainActivity}" drawable="com_android_fmradio"/>
+    <item component="com.android.fmradio" drawable="com_android_fmradio"/>
     <item component="com.android.gallery3d" drawable="com_android_gallery3d"/>
     <item component="com.android.health.connect.backuprestore" drawable="com_android_health_connect_backuprestore"/>
     <item component="com.android.hotspot2.osulogin" drawable="com_android_hotspot2_osulogin"/>
@@ -160,8 +160,8 @@
     <item component="com.android.location.fused" drawable="com_android_location_fused"/>
     <item component="com.android.managedprovisioning" drawable="com_android_managedprovisioning"/>
     <item component="com.android.managedprovisioning.overlay" drawable="com_android_managedprovisioning_overlay"/>
-    <item component="ComponentInfo{com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity}" drawable="com_android_mms"/>
-    <item component="com.android.messaging" drawable="com_android_mms"/>
+    <item component="ComponentInfo{com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity}" drawable="com_android_messaging"/>
+    <item component="com.android.messaging" drawable="com_android_messaging"/>
     <item component="com.android.microdroid.empty_payload" drawable="com_android_microdroid_empty_payload"/>
     <item component="com.android.mms" drawable="com_android_mms"/>
     <item component="com.android.mms.service" drawable="com_android_mms_service"/>
@@ -220,8 +220,8 @@
     <item component="com.android.simappdialog" drawable="com_android_simappdialog"/>
     <item component="com.android.soundpicker" drawable="com_android_soundpicker"/>
     <item component="com.android.soundrecorder" drawable="com_android_soundrecorder"/>
-    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain}" drawable="com_android_stk_overlay_miui"/>
-    <item component="com.android.stk" drawable="com_android_stk_overlay_miui"/>
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain}" drawable="com_android_stk"/>
+    <item component="com.android.stk" drawable="com_android_stk"/>
     <item component="com.android.stk.overlay.miui" drawable="com_android_stk_overlay_miui"/>
     <item component="com.android.systemui.accessibility.accessibilitymenu" drawable="com_android_systemui_accessibility_accessibilitymenu"/>
     <item component="com.android.systemui.gesture.line.overlay" drawable="com_android_systemui_gesture_line_overlay"/>
@@ -939,10 +939,10 @@
     <item component="io.vi.hypertheme" drawable="io_vi_hypertheme"/>
     <item component="me.ele" drawable="me_ele"/>
     <item component="me.ele.crowdsource" drawable="me_ele_crowdsource"/>
-    <item component="ComponentInfo{me.fukia.yaoyoro.aperture/org.lineageos.aperture.CameraLauncher}" drawable="com_android_camera"/>
-    <item component="me.fukia.yaoyoro.aperture" drawable="com_android_camera"/>
-    <item component="ComponentInfo{me.fukia.yaoyoro.glimpse/org.lineageos.glimpse.MainActivity}" drawable="com_android_gallery3d"/>
-    <item component="me.fukia.yaoyoro.glimpse" drawable="com_android_gallery3d"/>
+    <item component="ComponentInfo{me.fukia.yaoyoro.aperture/org.lineageos.aperture.CameraLauncher}" drawable="me_fukia_yaoyoro_aperture"/>
+    <item component="me.fukia.yaoyoro.aperture" drawable="me_fukia_yaoyoro_aperture"/>
+    <item component="ComponentInfo{me.fukia.yaoyoro.glimpse/org.lineageos.glimpse.MainActivity}" drawable="me_fukia_yaoyoro_glimpse"/>
+    <item component="me.fukia.yaoyoro.glimpse" drawable="me_fukia_yaoyoro_glimpse"/>
     <item component="ComponentInfo{me.fukia.yaoyoro.recorder/org.lineageos.recorder.RecorderActivity}" drawable="me_fukia_yaoyoro_recorder"/>
     <item component="me.fukia.yaoyoro.recorder" drawable="me_fukia_yaoyoro_recorder"/>
     <item component="me.weishu.kernelsu" drawable="me_weishu_kernelsu"/>
@@ -957,8 +957,8 @@
     <item component="ComponentInfo{org.frknkrc44.hma_oss/org.frknkrc44.hma_oss.MainActivityLauncher}" drawable="org_frknkrc44_hma_oss"/>
     <item component="org.frknkrc44.hma_oss" drawable="org_frknkrc44_hma_oss"/>
     <item component="org.ifaa.aidl.manager" drawable="org_ifaa_aidl_manager"/>
-    <item component="ComponentInfo{org.lineageos.etar/com.android.calendar.AllInOneActivity}" drawable="com_android_calendar"/>
-    <item component="org.lineageos.etar" drawable="com_android_calendar"/>
+    <item component="ComponentInfo{org.lineageos.etar/com.android.calendar.AllInOneActivity}" drawable="org_lineageos_etar"/>
+    <item component="org.lineageos.etar" drawable="org_lineageos_etar"/>
     <item component="ComponentInfo{org.lsposed.corepatch/org.lsposed.corepatch.LauncherAlias}" drawable="org_lsposed_corepatch"/>
     <item component="org.lsposed.corepatch" drawable="org_lsposed_corepatch"/>
     <item component="ComponentInfo{org.swiftapps.swiftbackup/org.swiftapps.swiftbackup.intro.IntroActivity}" drawable="org_swiftapps_swiftbackup"/>

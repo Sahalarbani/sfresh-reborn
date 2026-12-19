@@ -942,3 +942,11 @@ com_ziroom_ziroomcustomer	Ziroomcustomer	com.ziroom.ziroomcustomer
 com_yaya_zone	Zone	com.yaya.zone
 us_zoom_videomeetings	Zoom	us.zoom.videomeetings
 com_daofeng_zuhaowan	Zuhaowan	com.daofeng.zuhaowan
+com_android_dialer	Telepon	com.android.dialer
+com_android_documentsui	File	com.android.documentsui
+com_android_fmradio	Radio FM	com.android.fmradio
+com_android_messaging	Perpesanan	com.android.messaging
+com_android_stk	SIM Toolkit	com.android.stk
+me_fukia_yaoyoro_aperture	Kamera	me.fukia.yaoyoro.aperture
+me_fukia_yaoyoro_glimpse	Galeri	me.fukia.yaoyoro.glimpse
+org_lineageos_etar	Kalender	org.lineageos.etar
