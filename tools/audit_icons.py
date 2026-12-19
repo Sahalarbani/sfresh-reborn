@@ -39,8 +39,8 @@ def main():
     for name in ("iconmask", "iconupon"):
         if name not in files:
             fail(f"masking asset {name} missing")
-    if not any(n.startswith("iconback_") for n in files):
-        fail("no iconback_* masking asset")
+    if any(n.startswith("iconback_") for n in files):
+        fail("iconback_* present; glass variant F has no background")
 
     try:
         from PIL import Image
@@ -68,9 +68,13 @@ def main():
     for i in items:
         if i.get("drawable") not in files:
             fail(f"appfilter drawable {i.get('drawable')} missing")
-    for tag in ("scale", "iconback", "iconmask", "iconupon"):
+    for tag in ("scale", "iconmask", "iconupon"):
         if tree.find(tag) is None:
             fail(f"appfilter missing <{tag}>")
+    if tree.find("iconback") is not None:
+        fail("appfilter has <iconback>; glass variant F = no background")
+    if tree.find("scale").get("factor") != "1.05":
+        fail("scale factor != 1.05 (glass variant F)")
 
     for path in ("app/src/main/res/xml/drawable.xml",
                  "app/src/main/assets/drawable.xml"):

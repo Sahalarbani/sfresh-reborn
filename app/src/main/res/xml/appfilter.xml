@@ -1,16 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SFresh Reborn appfilter v1.1.0: 913 ikon katalog,
      893 paket terpetakan (sisanya aset tema di katalog).
-     Item component="<package>" = fallback per paket; ComponentInfo
-     hanya dari data nyata (app terpasang di HP acuan). -->
+     Masking iOS glass varian F (keputusan user 2026-12-20): TANPA
+     iconback/background, iconmask bentuk squircle, iconupon border
+     glass, scale 1.05. Border glass juga di-bake ke semua ikon
+     terpetakan supaya seragam. ComponentInfo hanya data nyata. -->
 <resources>
-    <scale factor="0.8"/>
-    <iconback img="iconback_1"/>
-    <iconback img="iconback_2"/>
-    <iconback img="iconback_3"/>
-    <iconback img="iconback_4"/>
-    <iconback img="iconback_5"/>
-    <iconback img="iconback_6"/>
+    <scale factor="1.05"/>
     <iconmask img="iconmask"/>
     <iconupon img="iconupon"/>
     <item component="ai.x.grok" drawable="ai_x_grok"/>

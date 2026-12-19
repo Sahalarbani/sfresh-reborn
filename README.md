@@ -30,10 +30,13 @@ berdampingan, tinggal pilih di launcher.
   ternyata sudah ada di set aset asal.
 - Cakupan jujur: set aset asal berat ke aplikasi China/MIUI; gelombang
   ini menutup ikon inti Indonesia/global yang paling sering dipakai.
-  Aplikasi lain yang belum terpetakan dibungkus masking
-  (`iconback` gradasi / `iconmask` squircle / `iconupon` border glossy /
-  `scale 0.8`) di launcher yang mendukungnya, termasuk SLauncher,
-  jadi bentuknya tetap seragam.
+  Aplikasi lain yang belum terpetakan dibungkus masking iOS glass
+  **tanpa background**: `iconmask` squircle + `iconupon` border glass
+  + `scale 1.05`, tanpa `iconback` sama sekali. Border glass yang sama
+  juga ditempel (bake) ke semua ikon terpetakan, jadi yang terpetakan
+  dan belum terpetakan seragam. Koreksi jujur: v1.0.0 sempat memakai
+  masking bingkai gradasi warna-warni yang salah arah — itu diperbaiki
+  di v1.1.0 ini sesuai aset glass yang memang sudah disiapkan.
 - Pemetaan memakai fallback per paket (`component="<package>"`, dibaca
   SLauncher) plus `ComponentInfo` untuk paket yang activity
   launcher-nya diketahui dari data nyata. Launcher yang hanya membaca

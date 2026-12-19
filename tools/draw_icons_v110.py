@@ -569,6 +569,28 @@ def main():
         labels[pkg] = {"com.ss.android.ugc.trill": "TikTok", "com.canva.editor": "Canva", "com.amazon.mShop.android.shopping": "Amazon", "com.telkomsel.tcash": "LinkAja"}.get(pkg, pkg)
         print("alias", pkg, "->", name)
 
+    # Bake icon_border glass into original mapped icons. New/redrawn icons
+    # already carry the border from render(); tools/border-baked.json makes
+    # this idempotent (never double-bake).
+    baked_path = os.path.join(ROOT, "tools/border-baked.json")
+    baked = set(json.load(open(baked_path))) if os.path.exists(baked_path) else set()
+    fresh = {icon_map[p] for _, p, *_ in NEW_ICONS + REDRAW}
+    border256 = Image.open(os.path.join(DRAW, "iconupon.webp")).convert("RGBA")
+    count = 0
+    for pkg, name in sorted(icon_map.items()):
+        if "." not in pkg and pkg != "android":
+            continue
+        if name in fresh or name in baked:
+            continue
+        path = os.path.join(DRAW, name + ".webp")
+        im = Image.open(path).convert("RGBA")
+        im.alpha_composite(border256.resize(im.size, Image.LANCZOS))
+        im.save(path, quality=92, method=4)
+        baked.add(name)
+        count += 1
+    json.dump(sorted(baked), open(baked_path, "w"), indent=1)
+    print(f"border baked into {count} original icons ({len(baked)} total recorded)")
+
     # appfilter: rebuild from icon-map, keep masking header shape
     items = []
     for pkg in sorted(icon_map):
@@ -589,13 +611,13 @@ def main():
     lines = ['<?xml version="1.0" encoding="utf-8"?>',
              f'<!-- SFresh Reborn appfilter v1.1.0: {len(icon_map)} ikon katalog,',
              f'     {mapped} paket terpetakan (sisanya aset tema di katalog).',
-             '     Item component="<package>" = fallback per paket; ComponentInfo',
-             '     hanya dari data nyata (app terpasang di HP acuan). -->',
-             '<resources>', '    <scale factor="0.8"/>']
-    for i in range(1, 7):
-        lines.append(f'    <iconback img="iconback_{i}"/>')
-    lines += ['    <iconmask img="iconmask"/>',
-              '    <iconupon img="iconupon"/>']
+             '     Masking iOS glass varian F (keputusan user 2026-12-20): TANPA',
+             '     iconback/background, iconmask bentuk squircle, iconupon border',
+             '     glass, scale 1.05. Border glass juga di-bake ke semua ikon',
+             '     terpetakan supaya seragam. ComponentInfo hanya data nyata. -->',
+             '<resources>', '    <scale factor="1.05"/>',
+             '    <iconmask img="iconmask"/>',
+             '    <iconupon img="iconupon"/>']
     for comp, dr in items:
         lines.append(f'    <item component="{html.escape(comp, quote=True)}"'
                      f' drawable="{dr}"/>')
