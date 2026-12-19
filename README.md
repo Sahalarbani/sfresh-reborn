@@ -9,6 +9,29 @@ berdampingan, tinggal pilih di launcher.
 
 ![Ikon baru v1.1.0](docs/contact-sheet-v1.1.0.jpg)
 
+![Ikon baru v1.2.0](docs/contact-sheet-v1.2.0.jpg)
+
+## Isi v1.2.0
+
+- **944 ikon** 256×256 (WebP) di katalog; **936 paket aplikasi**
+  terpetakan di `appfilter.xml` (naik dari 909/893), sisanya aset tema.
+- Menutup **43 aplikasi terpasang yang sebelumnya belum terpetakan**
+  di HP pengembang: 35 ikon digambar baru programatik
+  (`tools/draw_icons_v120.py`, glyph besar menyerupai logo aslinya —
+  termasuk proyek sendiri DevBox/DevMCP/DrxTool/Sclone/SaPay/Sstiker/
+  Sboard/SFresh Reborn/S Fresh Pack/Al-Qur'an Pro, plus Brave,
+  APKMirror, myIM3, Speedtest, Wa Enhancer, dll) dan 8 alias ke ikon
+  pack yang glyph-nya memang sama (Telepon, Kamera, Kalender, Galeri,
+  Perpesanan, Radio FM, File, SIM Toolkit) tanpa file duplikat.
+  Ikon asli aplikasi hanya dilihat sebagai referensi, tidak disalin.
+- Chrome dan Spotify dari v1.1.0 digambar ulang: orb Chrome sekarang
+  segmen merah/kuning/hijau + pusat biru yang benar (sebelumnya ada
+  jari-jari putih aneh), Spotify sekarang cakram hijau dengan busur
+  hitam (sebelumnya mirip ikon wifi).
+- Masking tidak berubah: iOS glass varian F tanpa `iconback`,
+  `scale 1.05`, border glass di-bake ke ikon terpetakan.
+  `ComponentInfo` untuk 43 aplikasi itu dari data launcher nyata.
+
 ## v1.1.1
 
 Isi sama persis dengan v1.1.0 final (masking iOS glass tanpa

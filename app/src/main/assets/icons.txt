@@ -13,9 +13,11 @@ com_ushaqi_zhuishushenqi_adfree	Adfree	com.ushaqi.zhuishushenqi.adfree
 cn_adidas	Adidas	cn.adidas
 net_afdian_afdian	Afdian	net.afdian.afdian
 com_baidu_xin_aiqicha	Aiqicha	com.baidu.xin.aiqicha
+com_alquran_pro	Al-Qur'an Pro	com.alquran.pro
 com_alibaba_aliexpresshd	AliExpress	com.alibaba.aliexpresshd
 com_eg_android_alipaygphone	AlipayGphone	com.eg.android.AlipayGphone
 com_convenabject_allocat	Allocat	com.convenabject.allocat
+io_github_vvb2060_magisk	Alpha	io.github.vvb2060.magisk
 cn_amazon_mshop_android	Amazon	cn.amazon.mShop.android
 com_miui_analytics	Analytics	com.miui.analytics
 com_commercepro_and	And	com.commercepro.and
@@ -63,6 +65,7 @@ com_xiaomi_aon_aonapplication	AonApplication	com.xiaomi.aon.AonApplication
 com_android_adservices_api	Api	com.android.adservices.api
 com_qualcomm_qti_gpudrivers_art_api37	Api37	com.qualcomm.qti.gpudrivers.art.api37
 com_android_appsearch_apk	Apk	com.android.appsearch.apk
+com_apkmirror_helper_prod	APKMirror Installer	com.apkmirror.helper.prod
 ru_maximoff_apktool	Apktool	ru.maximoff.apktool
 com_xiaomi_apn	Apn	com.xiaomi.apn
 cn_adidas_app	App	cn.adidas.app
@@ -80,6 +83,7 @@ com_wandafilm_app	App	com.wandafilm.app
 com_xingye_app	App	com.xingye.app
 com_midea_ai_appliances	Appliances	com.midea.ai.appliances
 com_fanli_android_apps	Apps	com.fanli.android.apps
+com_google_android_apps_googleassistant	Asisten	com.google.android.apps.googleassistant
 com_qualcomm_atfwd	Atfwd	com.qualcomm.atfwd
 com_atour_atourlife	Atourlife	com.atour.atourlife
 com_azure_authenticator	Authenticator	com.azure.authenticator
@@ -122,6 +126,7 @@ com_chinamworld_bocmbci	Bocmbci	com.chinamworld.bocmbci
 com_booking	Booking	com.booking
 com_hpbr_bosszhipin	Bosszhipin	com.hpbr.bosszhipin
 com_psyone_brainmusic	Brainmusic	com.psyone.brainmusic
+com_brave_browser	Brave	com.brave.browser
 id_co_bri_brimo	BRImo	id.co.bri.brimo
 com_allook_browser	Browser	com.allook.browser
 com_android_browser	Browser	com.android.browser
@@ -237,10 +242,13 @@ com_xiaomi_market_ui_defaultlaunchericon	DefaultLauncherIcon	com.xiaomi.market.u
 com_duozhuayu_dejavu	Dejavu	com.duozhuayu.dejavu
 com_qunhe_designer	Designer	com.qunhe.designer
 com_android_deskclock	Deskclock	com.android.deskclock
+com_arbdev_devbox	DevBox	com.arbdev.devbox
+flar2_devcheck	DevCheck	flar2.devcheck
 cn_trinea_android_developertools	Developertools	cn.trinea.android.developertools
 com_android_deviceaswebcam	DeviceAsWebcam	com.android.DeviceAsWebcam
 com_qti_qualcomm_deviceinfo	Deviceinfo	com.qti.qualcomm.deviceinfo
 com_android_devicelockcontroller	Devicelockcontroller	com.android.devicelockcontroller
+com_arbdevai_devmcp	DevMCP	com.arbdevai.devmcp
 com_google_android_dialer	Dialer	com.google.android.dialer
 com_android_wifi_dialog	Dialog	com.android.wifi.dialog
 com_youdao_dict	Dict	com.youdao.dict
@@ -256,6 +264,7 @@ com_android_internal_display_cutout_emulation_double	Double	com.android.internal
 com_xunlei_downloadprovider	Downloadprovider	com.xunlei.downloadprovider
 com_android_providers_downloads	Downloads	com.android.providers.downloads
 com_bytedance_dreamina	Dreamina	com.bytedance.dreamina
+com_arbdevai_drxtool	DrxTool	com.arbdevai.drxtool
 com_shizhuang_duapp	Duapp	com.shizhuang.duapp
 com_android_dynsystem	Dynsystem	com.android.dynsystem
 com_mi_earphone	Earphone	com.mi.earphone
@@ -284,7 +293,9 @@ com_eshore_ezone	Ezone	com.eshore.ezone
 com_taihe_fans	Fans	com.taihe.fans
 com_masterj_fckmusic	Fckmusic	com.masterj.fckmusic
 com_fenqile_fenqile	Fenqile	com.fenqile.fenqile
+com_alphainventor_filemanager	File Manager +	com.alphainventor.filemanager
 com_android_fileexplorer	Fileexplorer	com.android.fileexplorer
+com_google_android_apps_nbu_files	Files by Google	com.google.android.apps.nbu.files
 com_xiaomi_finddevice	Finddevice	com.xiaomi.finddevice
 com_xiaomi_xmsf_finddevice	FindDevice	com.xiaomi.xmsf.FindDevice
 com_miui_findmy	Findmy	com.miui.findmy
@@ -292,6 +303,7 @@ com_adobe_firefly	Firefly	com.adobe.firefly
 com_leoao_fitness	Fitness	com.leoao.fitness
 com_variflight_flighthelper	Flighthelper	com.variflight.flighthelper
 id_flip	Flip	id.flip
+com_google_android_apps_labs_whisk	Flow	com.google.android.apps.labs.whisk
 com_blackshark_flutter_toolbox	Flutter_toolbox	com.blackshark.flutter_toolbox
 com_miui_fm	Fm	com.miui.fm
 com_xs_fm	Fm	com.xs.fm
@@ -299,6 +311,7 @@ com_miui_fmradio	Fmradio	com.miui.fmradio
 com_miui_fmservice	Fmservice	com.miui.fmservice
 folder_bg_grid_four_light_reserved	Folder Bg Grid Four Light Reserved	folder_bg_grid_four_light_reserved
 folder_bg_grid_four_reserved	Folder Bg Grid Four Reserved	folder_bg_grid_four_reserved
+com_fengiiley_frlegends	FR Legends	com.fengiiley.frlegends
 com_dts_freefireth	Free Fire	com.dts.freefireth
 com_douban_frodo	Frodo	com.douban.frodo
 com_android_location_fused	Fused	com.android.location.fused
@@ -328,6 +341,7 @@ com_gojek_app	Gojek	com.gojek.app
 com_google_android_googlequicksearchbox	Googlequicksearchbox	com.google.android.googlequicksearchbox
 com_gojek_gopay	GoPay	com.gojek.gopay
 com_grabtaxi_passenger	Grab	com.grabtaxi.passenger
+org_akanework_gramophone	Gramophone	org.akanework.gramophone
 ai_x_grok	Grok	ai.x.grok
 com_google_android_gsf	Gsf	com.google.android.gsf
 com_miui_minors_feature_presentation_ui_guide_guidehomepageactivity	GuideHomePageActivity	com.miui.minors.feature.presentation.ui.guide.GuideHomePageActivity
@@ -344,6 +358,7 @@ com_cmcc_hebao	Hebao	com.cmcc.hebao
 com_woapp_hebei	Hebei	com.woapp.hebei
 com_hxyd_hebgjj	Hebgjj	com.hxyd.hebgjj
 com_wudaokou_hippo	Hippo	com.wudaokou.hippo
+org_frknkrc44_hma_oss	HMA-OSS	org.frknkrc44.hma_oss
 com_dz_hmjc	Hmjc	com.dz.hmjc
 com_android_internal_display_cutout_emulation_hole	Hole	com.android.internal.display.cutout.emulation.hole
 com_baidu_homework	Homework	com.baidu.homework
@@ -397,6 +412,7 @@ com_android_keychain	Keychain	com.android.keychain
 com_moonshot_kimichat	Kimichat	com.moonshot.kimichat
 com_duowan_kiwi	Kiwi	com.duowan.kiwi
 com_jxedt_kms	Kms	com.jxedt.kms
+io_github_a13e300_ksuwebui	KsuWebUI	io.github.a13e300.ksuwebui
 cn_com_langeasy_langeasylexis	LangEasyLexis	cn.com.langeasy.LangEasyLexis
 com_tooyoung_lanzou	Lanzou	com.tooyoung.lanzou
 com_ss_android_lark	Lark	com.ss.android.lark
@@ -407,6 +423,7 @@ com_pingan_lifeinsurance	Lifeinsurance	com.pingan.lifeinsurance
 com_cloudy_linglingbang	Linglingbang	com.cloudy.linglingbang
 com_telkom_mwallet	LinkAja	com.telkom.mwallet
 com_baidu_searchbox_lite	Lite	com.baidu.searchbox.lite
+com_facebook_lite	Lite	com.facebook.lite
 com_gorgeous_lite	Lite	com.gorgeous.lite
 com_ss_android_article_lite	Lite	com.ss.android.article.lite
 com_ss_android_ugc_aweme_lite	Lite	com.ss.android.ugc.aweme.lite
@@ -507,11 +524,14 @@ cn_com_shbank_mper	Mper	cn.com.shbank.mper
 com_android_mtp	Mtp	com.android.mtp
 com_tencent_mtt	Mtt	com.tencent.mtt
 com_mt_mtxx_mtxx	Mtxx	com.mt.mtxx.mtxx
+com_facebook_aura	Muse	com.facebook.aura
 com_android_music	Music	com.android.music
 com_luna_music	Music	com.luna.music
 com_bca_mybca_omni_android	myBCA	com.bca.mybca.omni.android
 com_changsha_apps_android_mycs	Mycs	com.changsha.apps.android.mycs
+com_pure_indosat_care	myIM3	com.pure.indosat.care
 com_dafturn_mypertamina	MyPertamina	com.dafturn.mypertamina
+com_reveny_nativecheck	Native Detector	com.reveny.nativecheck
 com_maxwai_nclientv3	Nclientv3	com.maxwai.nclientv3
 com_newcapec_mobile_ncp	Ncp	com.newcapec.mobile.ncp
 com_kuaishou_nebula	Nebula	com.kuaishou.nebula
@@ -575,10 +595,13 @@ com_xueersi_parentsmeeting	Parentsmeeting	com.xueersi.parentsmeeting
 com_android_providers_partnerbookmarks	Partnerbookmarks	com.android.providers.partnerbookmarks
 com_miui_password	Password	com.miui.password
 com_miui_passwords	Passwords	com.miui.passwords
+org_lsposed_corepatch	Patch Inti N	org.lsposed.corepatch
+com_pawxy_browser	Pawxy	com.pawxy.browser
 com_android_compos_payload	Payload	com.android.compos.payload
 cmb_pb	Pb	cmb.pb
 com_jingdong_pdj	Pdj	com.jingdong.pdj
 cn_com_spdb_mobilebank_per	Per	cn.com.spdb.mobilebank.per
+me_fukia_yaoyoro_recorder	Perekam	me.fukia.yaoyoro.recorder
 com_tencent_phoenix	Phoenix	com.tencent.phoenix
 com_qti_phone	Phone	com.qti.phone
 com_youku_phone	Phone	com.youku.phone
@@ -665,11 +688,16 @@ cn_mediaio_rotate	Rotate	cn.mediaio.rotate
 com_pranavpandey_rotation	Rotation	com.pranavpandey.rotation
 com_xiaomi_router	Router	com.xiaomi.router
 com_qualcomm_qti_server_wigig_tethering_rro	Rro	com.qualcomm.qti.server.wigig.tethering.rro
+com_arbdevai_sfreshpack	S Fresh Pack	com.arbdevai.sfreshpack
+com_google_android_apps_credentialmanager	Sandi	com.google.android.apps.credentialmanager
+com_arbdev_sapay	SaPay	com.arbdev.sapay
 com_backlight_save	Save	com.backlight.save
 com_ss_android_lark_saxmsa667	Saxmsa667	com.ss.android.lark.saxmsa667
+com_sahalos_sboard	Sboard	com.sahalos.sboard
 com_kuaiduizuoye_scan	Scan	com.kuaiduizuoye.scan
 com_quark_scanking	Scanking	com.quark.scanking
 com_xiaomi_scanner	Scanner	com.xiaomi.scanner
+com_arbdevai_webclone_gecko	Sclone Gecko	com.arbdevai.webclone.gecko
 com_csii_scrcu	Scrcu	com.csii.scrcu
 com_miui_screenrecorder	Screenrecorder	com.miui.screenrecorder
 com_changan_scrm	Scrm	com.changan.scrm
@@ -694,6 +722,7 @@ com_android_federatedcompute_services	Services	com.android.federatedcompute.serv
 com_android_ondevicepersonalization_services	Services	com.android.ondevicepersonalization.services
 com_miui_core_internal_services	Services	com.miui.core.internal.services
 com_android_settings	Settings	com.android.settings
+com_arbdevai_sfreshreborn	SFresh Reborn	com.arbdevai.sfreshreborn
 com_tencent_tmgp_sgame	Sgame	com.tencent.tmgp.sgame
 com_google_android_ext_shared	Shared	com.google.android.ext.shared
 com_android_sharedstoragebackup	Sharedstoragebackup	com.android.sharedstoragebackup
@@ -720,11 +749,13 @@ com_android_soundpicker	Soundpicker	com.android.soundpicker
 com_android_soundrecorder	Soundrecorder	com.android.soundrecorder
 com_iflytek_spark	Spark	com.iflytek.spark
 com_adobe_sparklerandroid	Sparklerandroid	com.adobe.sparklerandroid
+org_zwanoo_android_speedtest	Speedtest	org.zwanoo.android.speedtest
 com_android_wifi_resources_overlay_spf	Spf	com.android.wifi.resources.overlay.spf
 com_google_android_wifi_resources_overlay_spf	Spf	com.google.android.wifi.resources.overlay.spf
 com_excean_splay	Splay	com.excean.splay
 com_yuedong_sport	Sport	com.yuedong.sport
 com_spotify_music	Spotify	com.spotify.music
+com_arbdevai_sstiker	Sstiker	com.arbdevai.sstiker
 com_d1jiema_st	St	com.d1jiema.st
 com_ygkj_chelaile_standard	Standard	com.ygkj.chelaile.standard
 status_bar_toggle_bluetooth_off	Status Bar Toggle Bluetooth Off	status_bar_toggle_bluetooth_off
@@ -749,6 +780,7 @@ com_gaotu100_superclass	Superclass	com.gaotu100.superclass
 com_gaotu100_superclass2	Superclass2	com.gaotu100.superclass2
 com_miui_supermarket	Supermarket	com.miui.supermarket
 com_csii_suzhoubank	Suzhoubank	com.csii.suzhoubank
+org_swiftapps_swiftbackup	Swift Backup	org.swiftapps.swiftbackup
 com_cpic_sxb	Sxb	com.cpic.sxb
 com_cpic_sxbxxe	Sxbxxe	com.cpic.sxbxxe
 com_miui_system	System	com.miui.system
@@ -802,6 +834,7 @@ com_taobao_trip	Trip	com.taobao.trip
 com_xiaomi_trustservice	Trustservice	com.xiaomi.trustservice
 com_qualcomm_qti_qms_service_trustzoneaccess	Trustzoneaccess	com.qualcomm.qti.qms.service.trustzoneaccess
 com_dremontiq_ts	Ts	com.dremontiq.ts
+org_telegram_group	Turrit	org.telegram.group
 com_fongmi_android_tv	Tv	com.fongmi.android.tv
 com_android_contacts_activities_twelvekeydialer	TwelveKeyDialer	com.android.contacts.activities.TwelveKeyDialer
 com_ucmobile	UCMobile	com.UCMobile
@@ -832,6 +865,7 @@ com_kwai_videoeditor	Videoeditor	com.kwai.videoeditor
 com_miui_videoplayer	Videoplayer	com.miui.videoplayer
 com_gtgj_view	View	com.gtgj.view
 ctrip_android_view	View	ctrip.android.view
+tipz_viola	Viola Next	tipz.viola
 com_xiaomi_vipaccount	Vipaccount	com.xiaomi.vipaccount
 com_achievo_vipshop	Vipshop	com.achievo.vipshop
 com_miui_virtualsim	Virtualsim	com.miui.virtualsim
@@ -843,6 +877,7 @@ com_android_voicedialer	Voicedialer	com.android.voicedialer
 com_miui_voicetrigger	Voicetrigger	com.miui.voicetrigger
 com_android_vpndialogs	Vpndialogs	com.android.vpndialogs
 com_miui_vsimcore	Vsimcore	com.miui.vsimcore
+com_wmods_wppenhacer	Wa Enhancer	com.wmods.wppenhacer
 com_duxiaoman_wallet	Wallet	com.duxiaoman.wallet
 com_mipay_wallet	Wallet	com.mipay.wallet
 com_android_wallpaperbackup	Wallpaperbackup	com.android.wallpaperbackup

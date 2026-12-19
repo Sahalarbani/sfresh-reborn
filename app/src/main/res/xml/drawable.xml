@@ -16,9 +16,11 @@
     <item drawable="cn_adidas"/>
     <item drawable="net_afdian_afdian"/>
     <item drawable="com_baidu_xin_aiqicha"/>
+    <item drawable="com_alquran_pro"/>
     <item drawable="com_alibaba_aliexpresshd"/>
     <item drawable="com_eg_android_alipaygphone"/>
     <item drawable="com_convenabject_allocat"/>
+    <item drawable="io_github_vvb2060_magisk"/>
     <item drawable="cn_amazon_mshop_android"/>
     <item drawable="com_miui_analytics"/>
     <item drawable="com_commercepro_and"/>
@@ -66,6 +68,7 @@
     <item drawable="com_android_adservices_api"/>
     <item drawable="com_qualcomm_qti_gpudrivers_art_api37"/>
     <item drawable="com_android_appsearch_apk"/>
+    <item drawable="com_apkmirror_helper_prod"/>
     <item drawable="ru_maximoff_apktool"/>
     <item drawable="com_xiaomi_apn"/>
     <item drawable="cn_adidas_app"/>
@@ -83,6 +86,7 @@
     <item drawable="com_xingye_app"/>
     <item drawable="com_midea_ai_appliances"/>
     <item drawable="com_fanli_android_apps"/>
+    <item drawable="com_google_android_apps_googleassistant"/>
     <item drawable="com_qualcomm_atfwd"/>
     <item drawable="com_atour_atourlife"/>
     <item drawable="com_azure_authenticator"/>
@@ -125,6 +129,7 @@
     <item drawable="com_booking"/>
     <item drawable="com_hpbr_bosszhipin"/>
     <item drawable="com_psyone_brainmusic"/>
+    <item drawable="com_brave_browser"/>
     <item drawable="id_co_bri_brimo"/>
     <item drawable="com_allook_browser"/>
     <item drawable="com_android_browser"/>
@@ -240,10 +245,13 @@
     <item drawable="com_duozhuayu_dejavu"/>
     <item drawable="com_qunhe_designer"/>
     <item drawable="com_android_deskclock"/>
+    <item drawable="com_arbdev_devbox"/>
+    <item drawable="flar2_devcheck"/>
     <item drawable="cn_trinea_android_developertools"/>
     <item drawable="com_android_deviceaswebcam"/>
     <item drawable="com_qti_qualcomm_deviceinfo"/>
     <item drawable="com_android_devicelockcontroller"/>
+    <item drawable="com_arbdevai_devmcp"/>
     <item drawable="com_google_android_dialer"/>
     <item drawable="com_android_wifi_dialog"/>
     <item drawable="com_youdao_dict"/>
@@ -259,6 +267,7 @@
     <item drawable="com_xunlei_downloadprovider"/>
     <item drawable="com_android_providers_downloads"/>
     <item drawable="com_bytedance_dreamina"/>
+    <item drawable="com_arbdevai_drxtool"/>
     <item drawable="com_shizhuang_duapp"/>
     <item drawable="com_android_dynsystem"/>
     <item drawable="com_mi_earphone"/>
@@ -287,7 +296,9 @@
     <item drawable="com_taihe_fans"/>
     <item drawable="com_masterj_fckmusic"/>
     <item drawable="com_fenqile_fenqile"/>
+    <item drawable="com_alphainventor_filemanager"/>
     <item drawable="com_android_fileexplorer"/>
+    <item drawable="com_google_android_apps_nbu_files"/>
     <item drawable="com_xiaomi_finddevice"/>
     <item drawable="com_xiaomi_xmsf_finddevice"/>
     <item drawable="com_miui_findmy"/>
@@ -295,6 +306,7 @@
     <item drawable="com_leoao_fitness"/>
     <item drawable="com_variflight_flighthelper"/>
     <item drawable="id_flip"/>
+    <item drawable="com_google_android_apps_labs_whisk"/>
     <item drawable="com_blackshark_flutter_toolbox"/>
     <item drawable="com_miui_fm"/>
     <item drawable="com_xs_fm"/>
@@ -302,6 +314,7 @@
     <item drawable="com_miui_fmservice"/>
     <item drawable="folder_bg_grid_four_light_reserved"/>
     <item drawable="folder_bg_grid_four_reserved"/>
+    <item drawable="com_fengiiley_frlegends"/>
     <item drawable="com_dts_freefireth"/>
     <item drawable="com_douban_frodo"/>
     <item drawable="com_android_location_fused"/>
@@ -331,6 +344,7 @@
     <item drawable="com_google_android_googlequicksearchbox"/>
     <item drawable="com_gojek_gopay"/>
     <item drawable="com_grabtaxi_passenger"/>
+    <item drawable="org_akanework_gramophone"/>
     <item drawable="ai_x_grok"/>
     <item drawable="com_google_android_gsf"/>
     <item drawable="com_miui_minors_feature_presentation_ui_guide_guidehomepageactivity"/>
@@ -347,6 +361,7 @@
     <item drawable="com_woapp_hebei"/>
     <item drawable="com_hxyd_hebgjj"/>
     <item drawable="com_wudaokou_hippo"/>
+    <item drawable="org_frknkrc44_hma_oss"/>
     <item drawable="com_dz_hmjc"/>
     <item drawable="com_android_internal_display_cutout_emulation_hole"/>
     <item drawable="com_baidu_homework"/>
@@ -400,6 +415,7 @@
     <item drawable="com_moonshot_kimichat"/>
     <item drawable="com_duowan_kiwi"/>
     <item drawable="com_jxedt_kms"/>
+    <item drawable="io_github_a13e300_ksuwebui"/>
     <item drawable="cn_com_langeasy_langeasylexis"/>
     <item drawable="com_tooyoung_lanzou"/>
     <item drawable="com_ss_android_lark"/>
@@ -410,6 +426,7 @@
     <item drawable="com_cloudy_linglingbang"/>
     <item drawable="com_telkom_mwallet"/>
     <item drawable="com_baidu_searchbox_lite"/>
+    <item drawable="com_facebook_lite"/>
     <item drawable="com_gorgeous_lite"/>
     <item drawable="com_ss_android_article_lite"/>
     <item drawable="com_ss_android_ugc_aweme_lite"/>
@@ -510,11 +527,14 @@
     <item drawable="com_android_mtp"/>
     <item drawable="com_tencent_mtt"/>
     <item drawable="com_mt_mtxx_mtxx"/>
+    <item drawable="com_facebook_aura"/>
     <item drawable="com_android_music"/>
     <item drawable="com_luna_music"/>
     <item drawable="com_bca_mybca_omni_android"/>
     <item drawable="com_changsha_apps_android_mycs"/>
+    <item drawable="com_pure_indosat_care"/>
     <item drawable="com_dafturn_mypertamina"/>
+    <item drawable="com_reveny_nativecheck"/>
     <item drawable="com_maxwai_nclientv3"/>
     <item drawable="com_newcapec_mobile_ncp"/>
     <item drawable="com_kuaishou_nebula"/>
@@ -578,10 +598,13 @@
     <item drawable="com_android_providers_partnerbookmarks"/>
     <item drawable="com_miui_password"/>
     <item drawable="com_miui_passwords"/>
+    <item drawable="org_lsposed_corepatch"/>
+    <item drawable="com_pawxy_browser"/>
     <item drawable="com_android_compos_payload"/>
     <item drawable="cmb_pb"/>
     <item drawable="com_jingdong_pdj"/>
     <item drawable="cn_com_spdb_mobilebank_per"/>
+    <item drawable="me_fukia_yaoyoro_recorder"/>
     <item drawable="com_tencent_phoenix"/>
     <item drawable="com_qti_phone"/>
     <item drawable="com_youku_phone"/>
@@ -668,11 +691,16 @@
     <item drawable="com_pranavpandey_rotation"/>
     <item drawable="com_xiaomi_router"/>
     <item drawable="com_qualcomm_qti_server_wigig_tethering_rro"/>
+    <item drawable="com_arbdevai_sfreshpack"/>
+    <item drawable="com_google_android_apps_credentialmanager"/>
+    <item drawable="com_arbdev_sapay"/>
     <item drawable="com_backlight_save"/>
     <item drawable="com_ss_android_lark_saxmsa667"/>
+    <item drawable="com_sahalos_sboard"/>
     <item drawable="com_kuaiduizuoye_scan"/>
     <item drawable="com_quark_scanking"/>
     <item drawable="com_xiaomi_scanner"/>
+    <item drawable="com_arbdevai_webclone_gecko"/>
     <item drawable="com_csii_scrcu"/>
     <item drawable="com_miui_screenrecorder"/>
     <item drawable="com_changan_scrm"/>
@@ -697,6 +725,7 @@
     <item drawable="com_android_ondevicepersonalization_services"/>
     <item drawable="com_miui_core_internal_services"/>
     <item drawable="com_android_settings"/>
+    <item drawable="com_arbdevai_sfreshreborn"/>
     <item drawable="com_tencent_tmgp_sgame"/>
     <item drawable="com_google_android_ext_shared"/>
     <item drawable="com_android_sharedstoragebackup"/>
@@ -723,11 +752,13 @@
     <item drawable="com_android_soundrecorder"/>
     <item drawable="com_iflytek_spark"/>
     <item drawable="com_adobe_sparklerandroid"/>
+    <item drawable="org_zwanoo_android_speedtest"/>
     <item drawable="com_android_wifi_resources_overlay_spf"/>
     <item drawable="com_google_android_wifi_resources_overlay_spf"/>
     <item drawable="com_excean_splay"/>
     <item drawable="com_yuedong_sport"/>
     <item drawable="com_spotify_music"/>
+    <item drawable="com_arbdevai_sstiker"/>
     <item drawable="com_d1jiema_st"/>
     <item drawable="com_ygkj_chelaile_standard"/>
     <item drawable="status_bar_toggle_bluetooth_off"/>
@@ -752,6 +783,7 @@
     <item drawable="com_gaotu100_superclass2"/>
     <item drawable="com_miui_supermarket"/>
     <item drawable="com_csii_suzhoubank"/>
+    <item drawable="org_swiftapps_swiftbackup"/>
     <item drawable="com_cpic_sxb"/>
     <item drawable="com_cpic_sxbxxe"/>
     <item drawable="com_miui_system"/>
@@ -805,6 +837,7 @@
     <item drawable="com_xiaomi_trustservice"/>
     <item drawable="com_qualcomm_qti_qms_service_trustzoneaccess"/>
     <item drawable="com_dremontiq_ts"/>
+    <item drawable="org_telegram_group"/>
     <item drawable="com_fongmi_android_tv"/>
     <item drawable="com_android_contacts_activities_twelvekeydialer"/>
     <item drawable="com_ucmobile"/>
@@ -835,6 +868,7 @@
     <item drawable="com_miui_videoplayer"/>
     <item drawable="com_gtgj_view"/>
     <item drawable="ctrip_android_view"/>
+    <item drawable="tipz_viola"/>
     <item drawable="com_xiaomi_vipaccount"/>
     <item drawable="com_achievo_vipshop"/>
     <item drawable="com_miui_virtualsim"/>
@@ -846,6 +880,7 @@
     <item drawable="com_miui_voicetrigger"/>
     <item drawable="com_android_vpndialogs"/>
     <item drawable="com_miui_vsimcore"/>
+    <item drawable="com_wmods_wppenhacer"/>
     <item drawable="com_duxiaoman_wallet"/>
     <item drawable="com_mipay_wallet"/>
     <item drawable="com_android_wallpaperbackup"/>
