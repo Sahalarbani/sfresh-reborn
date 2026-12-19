@@ -9,6 +9,17 @@ berdampingan, tinggal pilih di launcher.
 
 ![Ikon baru v1.1.0](docs/contact-sheet-v1.1.0.jpg)
 
+## v1.1.1
+
+Isi sama persis dengan v1.1.0 final (masking iOS glass tanpa
+background + border glass, 42 ikon inti baru) — hanya versionCode
+naik. Alasannya jujur: v1.1.0 sempat terbit dua kali, versi interim
+sebelum koreksi glass dan versi final sesudahnya, dengan
+versionCode yang sama. Yang terlanjur memasang versi interim tidak
+ditawari update oleh aplikasi karena versionCode-nya tidak lebih
+baru. v1.1.1 menutup celah itu supaya semua dapat isi final yang
+sama lewat in-app update.
+
 ## Isi v1.1.0
 
 - **909 ikon** 256×256 (WebP) di katalog; **893 paket aplikasi**
