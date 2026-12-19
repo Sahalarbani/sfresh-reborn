@@ -13,6 +13,19 @@ berdampingan, tinggal pilih di launcher.
 
 ![Sebelum vs sesudah v1.3.0](docs/contact-sheet-v1.3.0.jpg)
 
+![Alias v1.3.1](docs/contact-sheet-v1.3.1.jpg)
+
+## Isi v1.3.1
+
+- Audit aset: 867 aset tema semua sudah masuk pack, 847 terpetakan ke
+  paketnya sendiri, 20 aset tema non-app. Yang dimanfaatkan lagi:
+  **56 alias sah** dari aset yang sama (varian Lite/beta aplikasi sama
+  + aplikasi sistem sefungsi Samsung/ColorOS/vivo/Transsion/LineageOS)
+  sehingga **992 paket** terpetakan, katalog tetap 952 ikon.
+- PUBG Mobile diganti aset tema PUBG versi China (artwork asli) dan
+  WhatsApp Business diganti ikon WhatsApp original + badge B; sisa 30
+  ikon gambar programatik tidak punya aset tema, dipertahankan.
+
 ## Isi v1.3.0
 
 - Koreksi arah: aset tema ini adalah ikon **original** aplikasi yang

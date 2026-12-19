@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- SFresh Reborn appfilter v1.3.0: 952 ikon katalog,
-     936 paket terpetakan (sisanya aset tema di katalog).
+<!-- SFresh Reborn appfilter v1.3.1: 952 ikon katalog,
+     992 paket terpetakan (sisanya aset tema di katalog).
      Masking iOS glass varian F (keputusan user 2026-12-20): TANPA
      iconback/background, iconmask bentuk squircle, iconupon border
      glass, scale 1.05. Border glass juga di-bake ke semua ikon
@@ -1018,4 +1018,60 @@
     <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}" drawable="com_google_android_googlequicksearchbox"/>
     <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="com_openai_chatgpt"/>
     <item component="ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.default}" drawable="com_zhiliaoapp_musically"/>
+    <item component="com.android.camera2" drawable="com_android_camera"/>
+    <item component="com.bbk.calendar" drawable="com_google_android_calendar"/>
+    <item component="com.bbk.theme" drawable="com_android_thememanager"/>
+    <item component="com.coloros.calculator" drawable="com_android_calculator2"/>
+    <item component="com.coloros.calendar" drawable="com_google_android_calendar"/>
+    <item component="com.coloros.clock" drawable="com_android_deskclock"/>
+    <item component="com.coloros.contacts" drawable="com_google_android_contacts"/>
+    <item component="com.coloros.dialer" drawable="com_google_android_dialer"/>
+    <item component="com.coloros.filemanager" drawable="com_android_fileexplorer"/>
+    <item component="com.coloros.gallery3d" drawable="com_android_gallery3d"/>
+    <item component="com.coloros.mms" drawable="com_google_android_apps_messaging"/>
+    <item component="com.coloros.notes" drawable="com_miui_notes"/>
+    <item component="com.coloros.soundrecorder" drawable="com_android_soundrecorder"/>
+    <item component="com.coloros.weather2" drawable="com_miui_weather2"/>
+    <item component="com.facebook.mlite" drawable="com_facebook_orca"/>
+    <item component="com.google.android.calculator" drawable="com_android_calculator2"/>
+    <item component="com.google.android.deskclock" drawable="com_android_deskclock"/>
+    <item component="com.instagram.lite" drawable="com_instagram_android"/>
+    <item component="com.microsoft.emmx.beta" drawable="com_microsoft_emmx"/>
+    <item component="com.microsoft.emmx.canary" drawable="com_microsoft_emmx"/>
+    <item component="com.microsoft.emmx.dev" drawable="com_microsoft_emmx"/>
+    <item component="com.miui.personalassistant" drawable="com_miui_voiceassist"/>
+    <item component="com.oppo.camera" drawable="com_android_camera"/>
+    <item component="com.samsung.android.app.notes" drawable="com_miui_notes"/>
+    <item component="com.samsung.android.app.sbrowser" drawable="com_android_browser"/>
+    <item component="com.samsung.android.calendar" drawable="com_google_android_calendar"/>
+    <item component="com.samsung.android.contacts" drawable="com_google_android_contacts"/>
+    <item component="com.samsung.android.dialer" drawable="com_google_android_dialer"/>
+    <item component="com.samsung.android.email.provider" drawable="com_android_email"/>
+    <item component="com.samsung.android.messaging" drawable="com_google_android_apps_messaging"/>
+    <item component="com.sec.android.app.camera" drawable="com_android_camera"/>
+    <item component="com.sec.android.app.clockpackage" drawable="com_android_deskclock"/>
+    <item component="com.sec.android.app.myfiles" drawable="com_android_fileexplorer"/>
+    <item component="com.sec.android.app.popupcalculator" drawable="com_android_calculator2"/>
+    <item component="com.sec.android.gallery3d" drawable="com_android_gallery3d"/>
+    <item component="com.transsion.calculator" drawable="com_android_calculator2"/>
+    <item component="com.transsion.calendar" drawable="com_google_android_calendar"/>
+    <item component="com.transsion.clock" drawable="com_android_deskclock"/>
+    <item component="com.transsion.filemanager" drawable="com_android_fileexplorer"/>
+    <item component="com.transsion.gallery" drawable="com_android_gallery3d"/>
+    <item component="com.transsion.notes" drawable="com_miui_notes"/>
+    <item component="com.transsion.soundrecorder" drawable="com_android_soundrecorder"/>
+    <item component="com.transsion.weather" drawable="com_miui_weather2"/>
+    <item component="com.vivo.calculator" drawable="com_android_calculator2"/>
+    <item component="com.vivo.filemanager" drawable="com_android_fileexplorer"/>
+    <item component="com.vivo.gallery" drawable="com_android_gallery3d"/>
+    <item component="com.vivo.note" drawable="com_miui_notes"/>
+    <item component="com.vivo.soundrecorder" drawable="com_android_soundrecorder"/>
+    <item component="com.vivo.weather" drawable="com_miui_weather2"/>
+    <item component="org.lineageos.aperture" drawable="com_android_camera"/>
+    <item component="org.lineageos.eleven" drawable="com_android_music"/>
+    <item component="org.lineageos.glimpse" drawable="com_android_gallery3d"/>
+    <item component="org.lineageos.jelly" drawable="com_android_browser"/>
+    <item component="org.lineageos.recorder" drawable="com_android_soundrecorder"/>
+    <item component="org.telegram.messenger.beta" drawable="org_telegram_messenger"/>
+    <item component="org.thunderdog.challegram" drawable="org_telegram_messenger"/>
 </resources>
