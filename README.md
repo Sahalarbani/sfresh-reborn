@@ -17,6 +17,19 @@ berdampingan, tinggal pilih di launcher.
 
 ![Sistem pakai aset tema v1.3.2](docs/contact-sheet-v1.3.2.jpg)
 
+![Padanan aset v1.3.3](docs/contact-sheet-v1.3.3.jpg)
+
+## Isi v1.3.3
+
+- Padanan aset tema untuk app terpasang yang yakin brand/fungsinya
+  sama: **Chrome → aset `com.mi.globalbrowser`** (permintaan
+  pengembang), Turrit → aset Telegram, Facebook Lite → aset Facebook,
+  CapCut → aset `com.lemon.lv` (logo sama, banner 2027 hilang),
+  KsuWebUI → aset KernelSU. Katalog **939 ikon**, **992 paket**.
+- Kandidat ragu tidak diterapkan, menunggu pilihan pengembang:
+  Asisten, Sandi, Gramophone, File Manager +/Files by Google,
+  Brave/Pawxy/Viola, Play Store, SIM Toolkit, WhatsApp (aset ada `+`).
+
 ## Isi v1.3.2
 
 - Aplikasi sistem generik memakai **aset tema sfresh/sfresh** bila ada

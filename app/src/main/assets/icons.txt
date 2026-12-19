@@ -149,7 +149,6 @@ com_android_cameraextensions	Cameraextensions	com.android.cameraextensions
 com_intsig_camscanner	Camscanner	com.intsig.camscanner
 bin_mt_plus_canary	Canary	bin.mt.plus.canary
 cn_canva_editor	Canva	cn.canva.editor
-com_lemon_lvoverseas	CapCut	com.lemon.lvoverseas
 com_byd_aeri_caranywhere	Caranywhere	com.byd.aeri.caranywhere
 com_jiongji_andriod_card	Card	com.jiongji.andriod.card
 com_android_carrierconfig	Carrierconfig	com.android.carrierconfig
@@ -166,7 +165,6 @@ com_tencent_hunyuan_app_chat	Chat	com.tencent.hunyuan.app.chat
 com_openai_chatgpt	Chatgpt	com.openai.chatgpt
 com_digitalmall_chery	Chery	com.digitalmall.chery
 cn_jsb_china	China	cn.jsb.china
-com_android_chrome	Chrome	com.android.chrome
 cn_com_chsi_chsiapp	Chsiapp	cn.com.chsi.chsiapp
 com_cib_cibmb	Cibmb	com.cib.cibmb
 com_follow_clash	Clash	com.follow.clash
@@ -412,7 +410,6 @@ com_android_keychain	Keychain	com.android.keychain
 com_moonshot_kimichat	Kimichat	com.moonshot.kimichat
 com_duowan_kiwi	Kiwi	com.duowan.kiwi
 com_jxedt_kms	Kms	com.jxedt.kms
-io_github_a13e300_ksuwebui	KsuWebUI	io.github.a13e300.ksuwebui
 cn_com_langeasy_langeasylexis	LangEasyLexis	cn.com.langeasy.LangEasyLexis
 com_tooyoung_lanzou	Lanzou	com.tooyoung.lanzou
 com_ss_android_lark	Lark	com.ss.android.lark
@@ -423,7 +420,6 @@ com_pingan_lifeinsurance	Lifeinsurance	com.pingan.lifeinsurance
 com_cloudy_linglingbang	Linglingbang	com.cloudy.linglingbang
 com_telkom_mwallet	LinkAja	com.telkom.mwallet
 com_baidu_searchbox_lite	Lite	com.baidu.searchbox.lite
-com_facebook_lite	Lite	com.facebook.lite
 com_gorgeous_lite	Lite	com.gorgeous.lite
 com_ss_android_article_lite	Lite	com.ss.android.article.lite
 com_ss_android_ugc_aweme_lite	Lite	com.ss.android.ugc.aweme.lite
@@ -833,7 +829,6 @@ com_taobao_trip	Trip	com.taobao.trip
 com_xiaomi_trustservice	Trustservice	com.xiaomi.trustservice
 com_qualcomm_qti_qms_service_trustzoneaccess	Trustzoneaccess	com.qualcomm.qti.qms.service.trustzoneaccess
 com_dremontiq_ts	Ts	com.dremontiq.ts
-org_telegram_group	Turrit	org.telegram.group
 com_fongmi_android_tv	Tv	com.fongmi.android.tv
 com_android_contacts_activities_twelvekeydialer	TwelveKeyDialer	com.android.contacts.activities.TwelveKeyDialer
 com_ucmobile	UCMobile	com.UCMobile

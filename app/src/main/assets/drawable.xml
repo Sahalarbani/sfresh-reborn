@@ -152,7 +152,6 @@
     <item drawable="com_intsig_camscanner"/>
     <item drawable="bin_mt_plus_canary"/>
     <item drawable="cn_canva_editor"/>
-    <item drawable="com_lemon_lvoverseas"/>
     <item drawable="com_byd_aeri_caranywhere"/>
     <item drawable="com_jiongji_andriod_card"/>
     <item drawable="com_android_carrierconfig"/>
@@ -169,7 +168,6 @@
     <item drawable="com_openai_chatgpt"/>
     <item drawable="com_digitalmall_chery"/>
     <item drawable="cn_jsb_china"/>
-    <item drawable="com_android_chrome"/>
     <item drawable="cn_com_chsi_chsiapp"/>
     <item drawable="com_cib_cibmb"/>
     <item drawable="com_follow_clash"/>
@@ -415,7 +413,6 @@
     <item drawable="com_moonshot_kimichat"/>
     <item drawable="com_duowan_kiwi"/>
     <item drawable="com_jxedt_kms"/>
-    <item drawable="io_github_a13e300_ksuwebui"/>
     <item drawable="cn_com_langeasy_langeasylexis"/>
     <item drawable="com_tooyoung_lanzou"/>
     <item drawable="com_ss_android_lark"/>
@@ -426,7 +423,6 @@
     <item drawable="com_cloudy_linglingbang"/>
     <item drawable="com_telkom_mwallet"/>
     <item drawable="com_baidu_searchbox_lite"/>
-    <item drawable="com_facebook_lite"/>
     <item drawable="com_gorgeous_lite"/>
     <item drawable="com_ss_android_article_lite"/>
     <item drawable="com_ss_android_ugc_aweme_lite"/>
@@ -836,7 +832,6 @@
     <item drawable="com_xiaomi_trustservice"/>
     <item drawable="com_qualcomm_qti_qms_service_trustzoneaccess"/>
     <item drawable="com_dremontiq_ts"/>
-    <item drawable="org_telegram_group"/>
     <item drawable="com_fongmi_android_tv"/>
     <item drawable="com_android_contacts_activities_twelvekeydialer"/>
     <item drawable="com_ucmobile"/>
