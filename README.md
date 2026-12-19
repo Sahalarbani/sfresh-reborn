@@ -15,6 +15,27 @@ berdampingan, tinggal pilih di launcher.
 
 ![Alias v1.3.1](docs/contact-sheet-v1.3.1.jpg)
 
+![Sistem pakai aset tema v1.3.2](docs/contact-sheet-v1.3.2.jpg)
+
+## Isi v1.3.2
+
+- Aplikasi sistem generik memakai **aset tema sfresh/sfresh** bila ada
+  padanan fungsinya, bukan ikon original HP: Kamera
+  (`me.fukia.yaoyoro.aperture` → aset `com.android.camera`), Perekam
+  (→ `com.android.soundrecorder`), Galeri (→ `com.android.gallery3d`),
+  Kalender Etar (→ `com.google.android.calendar`), Telepon
+  (→ `com.google.android.dialer`), Pesan
+  (→ `com.google.android.apps.messaging`), File
+  (→ `com.android.fileexplorer`), Radio FM (→ `com.miui.fm`).
+  8 drawable original-HP v1.3.0 dihapus, katalog **944 ikon**,
+  tetap **992 paket** terpetakan.
+- Sudah aset tema sejak awal: jam, kalkulator, kontak, pengaturan,
+  browser Jelly, musik Eleven, alias sistem vendor v1.3.1.
+- Tidak diganti: SIM Toolkit (tidak ada aset SIM), Gramophone/File
+  Manager +/Files by Google/Sandi (brand spesifik), dan app sistem
+  tanpa padanan aset (wallpaper, keyboard, bluetooth, installer,
+  emergency, healthconnect, dll).
+
 ## Isi v1.3.1
 
 - Audit aset: 867 aset tema semua sudah masuk pack, 847 terpetakan ke

@@ -604,7 +604,6 @@
     <item drawable="cmb_pb"/>
     <item drawable="com_jingdong_pdj"/>
     <item drawable="cn_com_spdb_mobilebank_per"/>
-    <item drawable="me_fukia_yaoyoro_recorder"/>
     <item drawable="com_tencent_phoenix"/>
     <item drawable="com_qti_phone"/>
     <item drawable="com_youku_phone"/>
@@ -945,12 +944,5 @@
     <item drawable="com_yaya_zone"/>
     <item drawable="us_zoom_videomeetings"/>
     <item drawable="com_daofeng_zuhaowan"/>
-    <item drawable="com_android_dialer"/>
-    <item drawable="com_android_documentsui"/>
-    <item drawable="com_android_fmradio"/>
-    <item drawable="com_android_messaging"/>
     <item drawable="com_android_stk"/>
-    <item drawable="me_fukia_yaoyoro_aperture"/>
-    <item drawable="me_fukia_yaoyoro_glimpse"/>
-    <item drawable="org_lineageos_etar"/>
 </resources>
