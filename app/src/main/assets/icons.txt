@@ -83,7 +83,6 @@ com_wandafilm_app	App	com.wandafilm.app
 com_xingye_app	App	com.xingye.app
 com_midea_ai_appliances	Appliances	com.midea.ai.appliances
 com_fanli_android_apps	Apps	com.fanli.android.apps
-com_google_android_apps_googleassistant	Asisten	com.google.android.apps.googleassistant
 com_qualcomm_atfwd	Atfwd	com.qualcomm.atfwd
 com_atour_atourlife	Atourlife	com.atour.atourlife
 com_azure_authenticator	Authenticator	com.azure.authenticator
@@ -126,7 +125,6 @@ com_chinamworld_bocmbci	Bocmbci	com.chinamworld.bocmbci
 com_booking	Booking	com.booking
 com_hpbr_bosszhipin	Bosszhipin	com.hpbr.bosszhipin
 com_psyone_brainmusic	Brainmusic	com.psyone.brainmusic
-com_brave_browser	Brave	com.brave.browser
 id_co_bri_brimo	BRImo	id.co.bri.brimo
 com_allook_browser	Browser	com.allook.browser
 com_android_browser	Browser	com.android.browser
@@ -291,9 +289,7 @@ com_eshore_ezone	Ezone	com.eshore.ezone
 com_taihe_fans	Fans	com.taihe.fans
 com_masterj_fckmusic	Fckmusic	com.masterj.fckmusic
 com_fenqile_fenqile	Fenqile	com.fenqile.fenqile
-com_alphainventor_filemanager	File Manager +	com.alphainventor.filemanager
 com_android_fileexplorer	Fileexplorer	com.android.fileexplorer
-com_google_android_apps_nbu_files	Files by Google	com.google.android.apps.nbu.files
 com_xiaomi_finddevice	Finddevice	com.xiaomi.finddevice
 com_xiaomi_xmsf_finddevice	FindDevice	com.xiaomi.xmsf.FindDevice
 com_miui_findmy	Findmy	com.miui.findmy
@@ -339,7 +335,6 @@ com_gojek_app	Gojek	com.gojek.app
 com_google_android_googlequicksearchbox	Googlequicksearchbox	com.google.android.googlequicksearchbox
 com_gojek_gopay	GoPay	com.gojek.gopay
 com_grabtaxi_passenger	Grab	com.grabtaxi.passenger
-org_akanework_gramophone	Gramophone	org.akanework.gramophone
 ai_x_grok	Grok	ai.x.grok
 com_google_android_gsf	Gsf	com.google.android.gsf
 com_miui_minors_feature_presentation_ui_guide_guidehomepageactivity	GuideHomePageActivity	com.miui.minors.feature.presentation.ui.guide.GuideHomePageActivity
@@ -592,7 +587,6 @@ com_android_providers_partnerbookmarks	Partnerbookmarks	com.android.providers.pa
 com_miui_password	Password	com.miui.password
 com_miui_passwords	Passwords	com.miui.passwords
 org_lsposed_corepatch	Patch Inti N	org.lsposed.corepatch
-com_pawxy_browser	Pawxy	com.pawxy.browser
 com_android_compos_payload	Payload	com.android.compos.payload
 cmb_pb	Pb	cmb.pb
 com_jingdong_pdj	Pdj	com.jingdong.pdj
@@ -607,7 +601,6 @@ com_picacg_picacomic	Picacomic	com.picacg.picacomic
 com_xunmeng_pinduoduo	Pinduoduo	com.xunmeng.pinduoduo
 com_pinterest	Pinterest	com.pinterest
 com_ktllq_play	Play	com.ktllq.play
-com_android_vending	Play Store	com.android.vending
 cn_kuwo_player	Player	cn.kuwo.player
 com_miui_player	Player	com.miui.player
 com_maiyawx_playlet	Playlet	com.maiyawx.playlet
@@ -684,7 +677,6 @@ com_pranavpandey_rotation	Rotation	com.pranavpandey.rotation
 com_xiaomi_router	Router	com.xiaomi.router
 com_qualcomm_qti_server_wigig_tethering_rro	Rro	com.qualcomm.qti.server.wigig.tethering.rro
 com_arbdevai_sfreshpack	S Fresh Pack	com.arbdevai.sfreshpack
-com_google_android_apps_credentialmanager	Sandi	com.google.android.apps.credentialmanager
 com_arbdev_sapay	SaPay	com.arbdev.sapay
 com_backlight_save	Save	com.backlight.save
 com_ss_android_lark_saxmsa667	Saxmsa667	com.ss.android.lark.saxmsa667
@@ -859,7 +851,6 @@ com_kwai_videoeditor	Videoeditor	com.kwai.videoeditor
 com_miui_videoplayer	Videoplayer	com.miui.videoplayer
 com_gtgj_view	View	com.gtgj.view
 ctrip_android_view	View	ctrip.android.view
-tipz_viola	Viola Next	tipz.viola
 com_xiaomi_vipaccount	Vipaccount	com.xiaomi.vipaccount
 com_achievo_vipshop	Vipshop	com.achievo.vipshop
 com_miui_virtualsim	Virtualsim	com.miui.virtualsim
@@ -936,4 +927,3 @@ com_ziroom_ziroomcustomer	Ziroomcustomer	com.ziroom.ziroomcustomer
 com_yaya_zone	Zone	com.yaya.zone
 us_zoom_videomeetings	Zoom	us.zoom.videomeetings
 com_daofeng_zuhaowan	Zuhaowan	com.daofeng.zuhaowan
-com_android_stk	SIM Toolkit	com.android.stk

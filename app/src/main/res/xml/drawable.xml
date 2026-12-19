@@ -86,7 +86,6 @@
     <item drawable="com_xingye_app"/>
     <item drawable="com_midea_ai_appliances"/>
     <item drawable="com_fanli_android_apps"/>
-    <item drawable="com_google_android_apps_googleassistant"/>
     <item drawable="com_qualcomm_atfwd"/>
     <item drawable="com_atour_atourlife"/>
     <item drawable="com_azure_authenticator"/>
@@ -129,7 +128,6 @@
     <item drawable="com_booking"/>
     <item drawable="com_hpbr_bosszhipin"/>
     <item drawable="com_psyone_brainmusic"/>
-    <item drawable="com_brave_browser"/>
     <item drawable="id_co_bri_brimo"/>
     <item drawable="com_allook_browser"/>
     <item drawable="com_android_browser"/>
@@ -294,9 +292,7 @@
     <item drawable="com_taihe_fans"/>
     <item drawable="com_masterj_fckmusic"/>
     <item drawable="com_fenqile_fenqile"/>
-    <item drawable="com_alphainventor_filemanager"/>
     <item drawable="com_android_fileexplorer"/>
-    <item drawable="com_google_android_apps_nbu_files"/>
     <item drawable="com_xiaomi_finddevice"/>
     <item drawable="com_xiaomi_xmsf_finddevice"/>
     <item drawable="com_miui_findmy"/>
@@ -342,7 +338,6 @@
     <item drawable="com_google_android_googlequicksearchbox"/>
     <item drawable="com_gojek_gopay"/>
     <item drawable="com_grabtaxi_passenger"/>
-    <item drawable="org_akanework_gramophone"/>
     <item drawable="ai_x_grok"/>
     <item drawable="com_google_android_gsf"/>
     <item drawable="com_miui_minors_feature_presentation_ui_guide_guidehomepageactivity"/>
@@ -595,7 +590,6 @@
     <item drawable="com_miui_password"/>
     <item drawable="com_miui_passwords"/>
     <item drawable="org_lsposed_corepatch"/>
-    <item drawable="com_pawxy_browser"/>
     <item drawable="com_android_compos_payload"/>
     <item drawable="cmb_pb"/>
     <item drawable="com_jingdong_pdj"/>
@@ -610,7 +604,6 @@
     <item drawable="com_xunmeng_pinduoduo"/>
     <item drawable="com_pinterest"/>
     <item drawable="com_ktllq_play"/>
-    <item drawable="com_android_vending"/>
     <item drawable="cn_kuwo_player"/>
     <item drawable="com_miui_player"/>
     <item drawable="com_maiyawx_playlet"/>
@@ -687,7 +680,6 @@
     <item drawable="com_xiaomi_router"/>
     <item drawable="com_qualcomm_qti_server_wigig_tethering_rro"/>
     <item drawable="com_arbdevai_sfreshpack"/>
-    <item drawable="com_google_android_apps_credentialmanager"/>
     <item drawable="com_arbdev_sapay"/>
     <item drawable="com_backlight_save"/>
     <item drawable="com_ss_android_lark_saxmsa667"/>
@@ -862,7 +854,6 @@
     <item drawable="com_miui_videoplayer"/>
     <item drawable="com_gtgj_view"/>
     <item drawable="ctrip_android_view"/>
-    <item drawable="tipz_viola"/>
     <item drawable="com_xiaomi_vipaccount"/>
     <item drawable="com_achievo_vipshop"/>
     <item drawable="com_miui_virtualsim"/>
@@ -939,5 +930,4 @@
     <item drawable="com_yaya_zone"/>
     <item drawable="us_zoom_videomeetings"/>
     <item drawable="com_daofeng_zuhaowan"/>
-    <item drawable="com_android_stk"/>
 </resources>
