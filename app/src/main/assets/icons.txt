@@ -929,9 +929,9 @@ us_zoom_videomeetings	Zoom	us.zoom.videomeetings
 com_daofeng_zuhaowan	Zuhaowan	com.daofeng.zuhaowan
 com_brave_browser	Brave	com.brave.browser
 com_pawxy_browser	Pawxy	com.pawxy.browser
-tipz_viola	Viola Next	tipz.viola
-org_akanework_gramophone	Gramophone	org.akanework.gramophone
 com_alphainventor_filemanager	File Manager +	com.alphainventor.filemanager
 com_google_android_apps_nbu_files	Files by Google	com.google.android.apps.nbu.files
 org_lineageos_etar	Kalender (Etar)	org.lineageos.etar
 com_android_messaging	Perpesanan	com.android.messaging
+com_google_android_apps_googleassistant	Asisten	com.google.android.apps.googleassistant
+com_google_android_apps_credentialmanager	Sandi	com.google.android.apps.credentialmanager

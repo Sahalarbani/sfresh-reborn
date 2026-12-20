@@ -935,7 +935,7 @@
     <item drawable="com_brave_browser"/>
     <item drawable="com_google_android_apps_nbu_files"/>
     <item drawable="com_pawxy_browser"/>
-    <item drawable="org_akanework_gramophone"/>
     <item drawable="org_lineageos_etar"/>
-    <item drawable="tipz_viola"/>
+    <item drawable="com_google_android_apps_credentialmanager"/>
+    <item drawable="com_google_android_apps_googleassistant"/>
 </resources>

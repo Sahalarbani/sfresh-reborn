@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- SFresh Reborn appfilter v1.3.5: 937 ikon katalog,
+<!-- SFresh Reborn appfilter v1.3.6: 937 ikon katalog,
      992 paket terpetakan (sisanya aset tema di katalog).
      Masking iOS glass varian F (keputusan user 2026-12-20): TANPA
      iconback/background, iconmask bentuk squircle, iconupon border
@@ -414,14 +414,14 @@
     <item component="com.gojek.gopay" drawable="com_gojek_gopay"/>
     <item component="com.google.android.apps.authenticator2" drawable="com_google_android_apps_authenticator2"/>
     <item component="com.google.android.apps.bard" drawable="com_google_android_apps_bard"/>
-    <item component="ComponentInfo{com.google.android.apps.credentialmanager/com.google.android.apps.credentialmanager.launcher.LauncherActivity}" drawable="com_miui_password"/>
-    <item component="com.google.android.apps.credentialmanager" drawable="com_miui_password"/>
+    <item component="ComponentInfo{com.google.android.apps.credentialmanager/com.google.android.apps.credentialmanager.launcher.LauncherActivity}" drawable="com_google_android_apps_credentialmanager"/>
+    <item component="com.google.android.apps.credentialmanager" drawable="com_google_android_apps_credentialmanager"/>
     <item component="com.google.android.apps.docs" drawable="com_google_android_apps_docs"/>
     <item component="com.google.android.apps.docs.editors.docs" drawable="com_google_android_apps_docs_editors_docs"/>
     <item component="com.google.android.apps.docs.editors.sheets" drawable="com_google_android_apps_docs_editors_sheets"/>
     <item component="com.google.android.apps.docs.editors.slides" drawable="com_google_android_apps_docs_editors_slides"/>
-    <item component="ComponentInfo{com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity}" drawable="com_miui_voiceassist"/>
-    <item component="com.google.android.apps.googleassistant" drawable="com_miui_voiceassist"/>
+    <item component="ComponentInfo{com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity}" drawable="com_google_android_apps_googleassistant"/>
+    <item component="com.google.android.apps.googleassistant" drawable="com_google_android_apps_googleassistant"/>
     <item component="ComponentInfo{com.google.android.apps.labs.whisk/com.google.android.apps.labs.whisk.MainActivity}" drawable="com_google_android_apps_labs_whisk"/>
     <item component="com.google.android.apps.labs.whisk" drawable="com_google_android_apps_labs_whisk"/>
     <item component="com.google.android.apps.maps" drawable="com_google_android_apps_maps"/>
@@ -951,8 +951,8 @@
     <item component="my.maya.android" drawable="my_maya_android"/>
     <item component="net.afdian.afdian" drawable="net_afdian_afdian"/>
     <item component="notion.id" drawable="notion_id"/>
-    <item component="ComponentInfo{org.akanework.gramophone/org.akanework.gramophone.ui.MainActivity}" drawable="org_akanework_gramophone"/>
-    <item component="org.akanework.gramophone" drawable="org_akanework_gramophone"/>
+    <item component="ComponentInfo{org.akanework.gramophone/org.akanework.gramophone.ui.MainActivity}" drawable="com_miui_player"/>
+    <item component="org.akanework.gramophone" drawable="com_miui_player"/>
     <item component="org.codeaurora.ims" drawable="org_codeaurora_ims"/>
     <item component="ComponentInfo{org.frknkrc44.hma_oss/org.frknkrc44.hma_oss.MainActivityLauncher}" drawable="org_frknkrc44_hma_oss"/>
     <item component="org.frknkrc44.hma_oss" drawable="org_frknkrc44_hma_oss"/>
@@ -976,8 +976,8 @@
     <item component="ru.tech.imageresizershrinker" drawable="ru_tech_imageresizershrinker"/>
     <item component="ru.zdevs.zarchiver" drawable="ru_zdevs_zarchiver"/>
     <item component="ru.zdevs.zarchiver.pro" drawable="ru_zdevs_zarchiver_pro"/>
-    <item component="ComponentInfo{tipz.viola/tipz.viola.LauncherActivity}" drawable="tipz_viola"/>
-    <item component="tipz.viola" drawable="tipz_viola"/>
+    <item component="ComponentInfo{tipz.viola/tipz.viola.LauncherActivity}" drawable="com_allook_browser"/>
+    <item component="tipz.viola" drawable="com_allook_browser"/>
     <item component="tv.danmaku.bili" drawable="tv_danmaku_bili"/>
     <item component="us.zoom.videomeetings" drawable="us_zoom_videomeetings"/>
     <item component="vendor.qti.bluetooth.xpan" drawable="vendor_qti_bluetooth_xpan"/>
